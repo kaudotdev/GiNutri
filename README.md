@@ -153,6 +153,6 @@ Este projeto é privado e de uso exclusivo de Gislaine Mendes.
 
 <div align="center">
 
-Desenvolvido com 💚 para **Ginutri**
+Desenvolvido com 💚 para **Ginutri**, por Kaudotdev
 
 </div>
